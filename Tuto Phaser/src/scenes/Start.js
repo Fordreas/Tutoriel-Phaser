@@ -29,7 +29,7 @@ export class Start extends Phaser.Scene {
         ship.play('fly');
 
         this.tweens.add({
-            targets: logo,
+            targets: ship,
             y: 400,
             duration: 1500,
             ease: 'Sine.inOut',
@@ -39,7 +39,7 @@ export class Start extends Phaser.Scene {
     }
 
     update() {
-        this.background.tilePositionX += 2;
+        this.background.tilePositionX += 10;
     }
     
 }
